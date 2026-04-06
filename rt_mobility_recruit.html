@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>알티모빌리티 | B2B 솔루션 영업 채용</title>
+<meta name="description" content="알티모빌리티 B2B 솔루션 영업 채용 | 경기 용인시 기흥구 | 정규직 | 잡앤커리어">
+<meta property="og:title" content="알티모빌리티 | B2B 솔루션 영업 채용">
+<meta property="og:description" content="차량 데이터(FMS) 기반 B2B 모빌리티 기업 알티모빌리티에서 솔루션 영업 인재를 모집합니다. 정규직 | 경기 용인시 기흥구">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #0a0a0f;
+    --dark: #111118;
+    --card: #16161f;
+    --green: #00e87a;
+    --green-dim: rgba(0,232,122,0.12);
+    --green-border: rgba(0,232,122,0.25);
+    --white: #ffffff;
+    --gray: #8888a0;
+    --light: #e8e8f0;
+    --border: rgba(255,255,255,0.08);
+    --border-light: rgba(255,255,255,0.05);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background: var(--black);
+    color: var(--white);
+    line-height: 1.7;
+  }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    padding: 80px 24px 70px;
+    text-align: center;
+    background: var(--dark);
+  }
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,232,122,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,232,122,0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+  }
+  .hero-glow {
+    position: absolute;
+    top: -100px; left: 50%;
+    transform: translateX(-50%);
+    width: 600px; height: 400px;
+    background: radial-gradient(ellipse, rgba(0,232,122,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--green-dim);
+    border: 1px solid var(--green-border);
+    color: var(--green);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+    position: relative; z-index: 1;
+  }
+  .hero-tag::before {
+    content: '';
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+  .hero-company {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--gray);
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    position: relative; z-index: 1;
+  }
+  .hero h1 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: clamp(32px, 6vw, 58px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    position: relative; z-index: 1;
+    margin-bottom: 12px;
+  }
+  .hero h1 .accent { color: var(--green); }
+  .hero-sub {
+    font-size: 15px;
+    color: var(--gray);
+    position: relative; z-index: 1;
+    margin-bottom: 40px;
+    line-height: 1.8;
+  }
+  .hero-chips {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    justify-content: center;
+    position: relative; z-index: 1;
+  }
+  .chip {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border);
+    color: var(--light);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 7px 16px;
+    border-radius: 100px;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .chip.highlight {
+    background: var(--green-dim);
+    border-color: var(--green-border);
+    color: var(--green);
+    font-weight: 700;
+  }
+
+  /* CONTAINER */
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+  }
+
+  /* SECTION */
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px 28px;
+    margin-top: 16px;
+    animation: fadeUp 0.5s ease both;
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .section:nth-child(2) { animation-delay: 0.05s; }
+  .section:nth-child(3) { animation-delay: 0.10s; }
+  .section:nth-child(4) { animation-delay: 0.15s; }
+  .section:nth-child(5) { animation-delay: 0.20s; }
+
+  .section-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--green);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  /* ABOUT */
+  .about-text {
+    font-size: 14px;
+    color: #cccce0;
+    line-height: 2;
+  }
+
+  /* INFO GRID */
+  .info-grid {
+    display: grid;
+    gap: 10px;
+  }
+  .info-row {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 12px;
+    padding: 12px 16px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+  }
+  .info-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--green);
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+  }
+  .info-value {
+    font-size: 13px;
+    color: var(--light);
+    display: flex;
+    align-items: center;
+  }
+
+  /* POSITION ITEMS */
+  .position-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .position-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 16px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    transition: border-color 0.2s;
+  }
+  .position-item:hover { border-color: var(--green-border); }
+  .position-num {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--green);
+    background: var(--green-dim);
+    border: 1px solid var(--green-border);
+    width: 28px; height: 28px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .position-text {
+    font-size: 14px;
+    color: #cccce0;
+    line-height: 1.6;
+  }
+
+  /* REQUIREMENT GRID */
+  .req-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .req-box {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .req-box h4 {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--green);
+    font-family: 'DM Sans', sans-serif;
+    margin-bottom: 14px;
+  }
+  .req-box ul { list-style: none; }
+  .req-box ul li {
+    font-size: 13px;
+    color: #cccce0;
+    padding: 5px 0;
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    border-bottom: 1px solid var(--border-light);
+  }
+  .req-box ul li:last-child { border-bottom: none; }
+  .req-box ul li::before {
+    content: '→';
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 700;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  /* PROCESS */
+  .process {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    flex-wrap: wrap;
+  }
+  .process-step {
+    text-align: center;
+    padding: 16px 20px;
+  }
+  .process-num {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--green);
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+  }
+  .process-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--white);
+    background: rgba(255,255,255,0.06);
+    border: 1px solid var(--border);
+    padding: 10px 20px;
+    border-radius: 8px;
+  }
+  .process-arrow {
+    color: var(--green);
+    font-size: 20px;
+    font-weight: 300;
+    opacity: 0.5;
+    margin: 0 4px;
+  }
+
+  /* APPLY */
+  .apply-section {
+    background: linear-gradient(135deg, rgba(0,232,122,0.1), rgba(0,232,122,0.03));
+    border: 1px solid var(--green-border);
+    border-radius: 16px;
+    padding: 40px 28px;
+    margin-top: 16px;
+    text-align: center;
+  }
+  .apply-section h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    letter-spacing: -0.5px;
+  }
+  .apply-section p {
+    font-size: 13px;
+    color: var(--gray);
+    margin-bottom: 28px;
+  }
+  .apply-btn {
+    display: inline-block;
+    background: var(--green);
+    color: var(--black);
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 36px;
+    border-radius: 100px;
+    text-decoration: none;
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: 0.3px;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .apply-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0,232,122,0.35);
+  }
+  .apply-secondary {
+    display: inline-block;
+    background: transparent;
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 100px;
+    text-decoration: none;
+    border: 1px solid var(--green-border);
+    margin-top: 12px;
+    font-family: 'DM Sans', sans-serif;
+    transition: background 0.2s;
+  }
+  .apply-secondary:hover { background: var(--green-dim); }
+
+  /* CONTACT */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 4px;
+  }
+  .contact-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 18px;
+  }
+  .contact-card .clabel {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--green);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-family: 'DM Sans', sans-serif;
+    margin-bottom: 6px;
+  }
+  .contact-card .cvalue {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--light);
+  }
+  .contact-card .csub {
+    font-size: 11px;
+    color: var(--gray);
+    margin-top: 3px;
+  }
+
+  /* DIVIDER */
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 20px 0;
+  }
+
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 11px;
+    color: var(--gray);
+    letter-spacing: 0.5px;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  @media (max-width: 500px) {
+    .req-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .section { padding: 24px 18px; }
+    .info-row { grid-template-columns: 80px 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-tag">Recruitment Open</div>
+  <p class="hero-company">알티모빌리티 × 잡앤커리어</p>
+  <h1>데이터로 움직이는<br><span class="accent">모빌리티의 미래</span>를<br>함께 만들어 갈 분</h1>
+  <p class="hero-sub">차량 데이터(FMS) 기반 B2B 솔루션 기업<br>알티모빌리티에서 <strong style="color:#fff;">B2B 솔루션 영업</strong> 인재를 모집합니다</p>
+  <div class="hero-chips">
+    <span class="chip">경기 용인시 기흥구</span>
+    <span class="chip">월~금 09:00~18:00</span>
+    <span class="chip highlight">정규직</span>
+    <span class="chip">면접 후 협의</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ABOUT -->
+  <div class="section">
+    <div class="section-label">About</div>
+    <p class="about-text">
+      <strong style="color:#fff;">알티모빌리티</strong>는 차량·렌터카·카셰어링 사업자를 대상으로 <strong style="color:var(--green);">차량 데이터(FMS) 기반 솔루션</strong>을 제공하는 B2B 모빌리티 기업입니다.<br><br>
+      모바일 플랫폼 및 통신기기 개발을 주력으로 하며, 경기도 용인시 기흥구에 본사를 두고 있습니다.
+    </p>
+  </div>
+
+  <!-- 근무 조건 -->
+  <div class="section">
+    <div class="section-label">Work Conditions</div>
+    <div class="info-grid">
+      <div class="info-row">
+        <div class="info-label">포지션</div>
+        <div class="info-value"><strong>B2B 솔루션 영업</strong></div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">고용형태</div>
+        <div class="info-value">정규직</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">근무지</div>
+        <div class="info-value">경기 용인시 기흥구 중부대로 184 힉스유타워 A동</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">근무시간</div>
+        <div class="info-value">주 5일 (월~금) 09:00 ~ 18:00</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">급여</div>
+        <div class="info-value">면접 후 협의 <span style="color:var(--gray); font-size:12px; margin-left:6px;">※ 희망연봉 기재 요망</span></div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">복리후생</div>
+        <div class="info-value">회사 내규에 따름</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 포지션 -->
+  <div class="section">
+    <div class="section-label">Position</div>
+    <div class="position-list">
+      <div class="position-item">
+        <div class="position-num">01</div>
+        <div class="position-text">고객사 데이터 분석을 통한 컨설팅 및 솔루션 제안</div>
+      </div>
+      <div class="position-item">
+        <div class="position-num">02</div>
+        <div class="position-text">기존 고객사 관리</div>
+      </div>
+      <div class="position-item">
+        <div class="position-num">03</div>
+        <div class="position-text">신규 고객사 확보 및 문제점 진단·솔루션 제안</div>
+      </div>
+      <div class="position-item">
+        <div class="position-num">04</div>
+        <div class="position-text">고객사 피드백 수집을 통한 시장 니즈 발굴 및 제안</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 자격요건 & 우대사항 -->
+  <div class="section">
+    <div class="section-label">Requirements</div>
+    <div class="req-grid">
+      <div class="req-box">
+        <h4>필수 요건</h4>
+        <ul>
+          <li>관제단말기 B2B 영업 경력</li>
+          <li>뛰어난 활동력과 실행력</li>
+          <li>커뮤니케이션·문제 해결 능력</li>
+          <li>문서 작성·프레젠테이션 역량</li>
+          <li>운전면허 소지자</li>
+        </ul>
+      </div>
+      <div class="req-box">
+        <h4>우대 사항</h4>
+        <ul>
+          <li>FMS / B2B IT 서비스 사업 경험</li>
+          <li>모빌리티 산업 경험</li>
+          <li>영업·마케팅 데이터 분석</li>
+          <li>외부 협업 프로세스 경험</li>
+          <li>자동차·데이터에 높은 관심</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 채용 프로세스 -->
+  <div class="section">
+    <div class="section-label">Process</div>
+    <div class="process">
+      <div class="process-step">
+        <div class="process-num">STEP 01</div>
+        <div class="process-name">서류 전형</div>
+      </div>
+      <div class="process-arrow">›</div>
+      <div class="process-step">
+        <div class="process-num">STEP 02</div>
+        <div class="process-name">면접 전형</div>
+      </div>
+      <div class="process-arrow">›</div>
+      <div class="process-step">
+        <div class="process-num">STEP 03</div>
+        <div class="process-name">최종 합격</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 지원하기 -->
+  <div class="apply-section">
+    <h3>Apply Now</h3>
+    <p>개인이력서 또는 입사지원서 (경력자는 경력기술서 포함) 제출<br>
+    <span style="font-size:11px; color:#666;">※ 희망연봉 반드시 기재 부탁드립니다</span></p>
+    <a class="apply-btn" href="https://drive.google.com/uc?export=download&id=1Co8OQ0_4vqmBeIyiM0fo2v3GA6tT8YJM" target="_blank">입사지원서 다운로드</a><br>
+    <a class="apply-secondary" href="mailto:jobnc@jobnc.co.kr">이력서 제출 jobnc@jobnc.co.kr</a>
+  </div>
+
+  <!-- 문의처 -->
+  <div class="section">
+    <div class="section-label">Contact</div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="clabel">담당자</div>
+        <div class="cvalue">잡앤커리어</div>
+        <div class="csub">HR사업본부</div>
+      </div>
+      <div class="contact-card">
+        <div class="clabel">이메일</div>
+        <div class="cvalue">jobnc@jobnc.co.kr</div>
+      </div>
+      <div class="contact-card">
+        <div class="clabel">문의 전화 1</div>
+        <div class="cvalue">010-5656-3459</div>
+      </div>
+      <div class="contact-card">
+        <div class="clabel">문의 전화 2</div>
+        <div class="cvalue">010-8980-5826</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 유의사항 -->
+  <div class="section" style="margin-top:16px; background:#0e0e16;">
+    <div class="section-label">유의사항 및 안내</div>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9; margin-bottom:8px;">• 상기 급여 및 복리후생 등의 채용 조건은 회사 사유에 의해 변경될 수 있습니다.</p>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9; margin-bottom:8px;">• 당사는 채용 합격 이전에 <strong style="color:var(--light);">계좌번호, 주민등록등본</strong> 제출을 요청하지 않습니다.</p>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9; margin-bottom:8px;">• 제출한 채용 관련 서류는 채용 여부가 확정된 이후 14일 안에 요청 시 반환 또는 폐기해드립니다.</p>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9; margin-bottom:8px;">• 기재한 개인정보는 입사 시 인사업무 외 다른 용도로 사용되지 않으며, 지원하신 이력서는 채용 추천을 위해 잡앤커리어 내부 데이터베이스에 저장됩니다.</p>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9; margin-bottom:8px;">• 채용 추천 비동의 시 인재채용팀으로 연락 부탁드립니다.</p>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9; margin-bottom:8px;">• 서류전형 합격자 발표 및 면접 전형은 입사지원 시 기입한 연락처로 개별 통보(문자 또는 유선)하며, 전형 방법 및 일정은 업체 사정에 따라 변경될 수 있습니다.</p>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9;">• 응시 분야에 적격자가 없는 경우 채용하지 않을 수 있습니다.</p>
+
+    <div class="divider"></div>
+
+    <div class="section-label">개인정보 보호 및 활용 동의</div>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9; margin-bottom:8px;">본 채용건에 최종 제출하신 입사지원서 상의 개인정보는 개인정보 보호법에 의거하여 당사 상시 채용을 위한 용도로만 사용됩니다. 입사지원서 제출 시 당사의 상시 채용 전형 과정에서의 개인정보 활용에 동의한 것으로 간주됩니다.</p>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9;">모든 채용 절차는 취업규칙, 근로기준법 및 관련 법규에 따라 진행되고 있으며, 채용절차의 공정화에 관한 법률 제11조 및 개인정보보호법 제21조에 따라 채용 서류의 반환 및 개인정보가 불필요하게 되었을 때는 지체없이 파기합니다.</p>
+
+    <div class="divider"></div>
+
+    <div class="section-label">채용 서류 반환 안내</div>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9; margin-bottom:8px;">본 고지는 채용절차의 공정화에 관한 법률 제11조 제5항에 따른 것으로, 최종합격이 되지 못한 구직자는 최종합격 발표일로부터 <strong style="color:var(--light);">180일 이내</strong>에 제출한 채용 서류의 반환을 청구할 수 있습니다.</p>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9; margin-bottom:8px;">단, 홈페이지 또는 전자우편으로 제출된 경우나 지원자가 자발적으로 제출한 경우는 제외됩니다. 반환 청구를 원하시는 지원자는 인사팀에 문의주시면 절차를 안내드립니다.</p>
+    <p style="font-size:12px; color:var(--gray); line-height:1.9;">최종합격 발표일로부터 180일까지 채용 서류를 보관하며, 해당 기간 내 반환 청구가 없을 경우 개인정보보호법에 따라 지체없이 일체를 파기할 예정입니다.</p>
+  </div>
+
+</div>
+
+<footer>
+  © 잡앤커리어 | jobnc@jobnc.co.kr | 010-5656-3459 / 010-8980-5826
+</footer>
+
+</body>
+</html>
